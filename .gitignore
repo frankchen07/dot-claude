@@ -15,6 +15,7 @@
 
 # Re-downloaded from the claude.ai account
 skills/synced/
+skills/.trash/
 
 # read-once runtime artifacts (keep the scripts)
 read-once/*

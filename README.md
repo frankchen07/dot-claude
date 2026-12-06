@@ -41,6 +41,8 @@ On an older clone, use this instead of `git pull` the first time. A pull stops o
 
 Then run `~/.claude/setup.sh`. It installs the pre-push secret scan, registers the marketplaces, and installs the turncard and Vercel plugins. If Claude Code rewrites `model` in `settings.json` on that first run, `git restore settings.json` undoes it and it stays undone. Memory, plans, and MCP servers stay per-machine.
 
+The full checklist, including moving MCP servers and `agent-memory/` and the hardcoded-path check (`skills/setup-dot-claude/portable-check.sh`), is the `setup-dot-claude` skill.
+
 ---
 
 ## Core files

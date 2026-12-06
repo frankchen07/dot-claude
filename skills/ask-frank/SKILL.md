@@ -45,6 +45,7 @@ A **flow** is a path through the skills. Most work runs along the **main flow**;
 - **Codebase feels messy** → **coding-codebase-cleanup**: safe no-behavior-change cleanup now, behavior changes written up as a plan.
 - **Going public** (open-sourcing a repo, sharing dotfiles or skills) → **coding-git-priv-pub** audit → **coding-git-history** to purge what's already in history.
 - **Committed a secret or a huge file** → **coding-git-history**.
+- **New computer, or moving this setup to another one** → **setup-dot-claude** (portable-path check, `setup.sh`, MCP servers and agent-memory via a private bundle).
 
 ## Domain builds
 

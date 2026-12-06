@@ -104,7 +104,7 @@ Always follow these rules:
 - Never git commit or git push without explicit approval from frank, even in permissionless mode
 
 ### Coding and Development
-- Use red/green test driven development.
+- Use red/green TDD; follow coding-tdd.
 
 ### Task-Lifecycle Skills
 
@@ -112,12 +112,14 @@ Quality-discipline skills mapped to the task lifecycle. Invoke proactively via t
 
 - At the start of any multi-step task → explore-effective-efficiency
 - When writing or editing code → coding-scope-discipline and coding-native-code
+- When adding behavior or fixing a bug whose cause is known → coding-tdd
+- When something's broken, failing, flaky, or slow and the cause is unknown → coding-diagnose-bugs
 - Before claiming anything works, is fixed, or passes — and before any state-changing command → output-prove-it
 - After verify-e2e-complete (see Subagent Checkers) or output-prove-it confirms work is done → compound-capture — its own self-check skips trivial/mechanical changes, no need to gate it here too
 - Before ending any turn that used tools or produced a deliverable → output-do-the-work, then comms-outcome-first for the final message
 - Before ending any turn that used a Skill or Agent (right before ExitPlanMode when planning, right before output-do-the-work otherwise) → audit-session-summary, invoked with `name: outcome; …` args (the turncard mod draws the card) — unless the user has asked to suppress it this session
 
-These are judgment skills; they compose with superpowers process skills (verification-before-completion, systematic-debugging) rather than replacing them. Purely conversational replies don't need them.
+These are judgment skills; they compose with the process skills above (coding-tdd, coding-diagnose-bugs) rather than replacing them. Purely conversational replies don't need them.
 
 ### Subagent Checkers
 
@@ -139,8 +141,8 @@ After significant changes:
 For UI/frontend changes:
 - test-ui — browser/mobile validation after implementation is complete
 
-When stuck on a bug after 1-2 attempts:
-- debug-root-cause — deep root cause analysis; call early, not as a last resort
+When stuck on a bug after 1-2 attempts, or for a long hunt that would flood the main context:
+- debug-root-cause — runs coding-diagnose-bugs in an isolated context; pass it any loop command and ruled-out hypotheses you already have; call early, not as a last resort
 
 ### Agents & Skills Together
 

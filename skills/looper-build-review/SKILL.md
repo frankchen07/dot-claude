@@ -32,13 +32,18 @@ frank can step away while this runs. Interrupt him only when a stop rule fires.
 
 ## Round 1: Build (red/green TDD, strictly from the spec)
 
-1. **Red:** write at least one test per AC, named with its AC id
-   (`test_ac3_empty_file_exits_1`, `it("AC-3: ...")`). Run them and confirm they
-   fail for the right reason, not because of an import error or a typo.
+Work one AC at a time (vertical slices, never all tests first). Follow coding-tdd
+for test quality. For each AC:
+
+1. **Red:** write one test, named with the AC id
+   (`test_ac3_empty_file_exits_1`, `it("AC-3: ...")`). Run it and confirm it
+   fails for the right reason, not because of an import error or a typo.
 2. **Green:** implement the minimum needed to pass. Follow coding-scope-discipline and
    coding-native-code. Build nothing beyond the spec. If the spec looks wrong
    mid-build, stop and ask frank. Don't silently deviate.
-3. Run the full suite. Everything must be green before review.
+3. Repeat with the next test until the AC is covered, then move to the next AC.
+
+When every AC is done, run the full suite. Everything must be green before review.
 
 ## Review
 

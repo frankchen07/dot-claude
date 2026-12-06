@@ -125,7 +125,7 @@ These are judgment skills; they compose with the process skills above (coding-td
 
 External reviewers — use after task-lifecycle skills, not instead of them.
 
-After implementing a feature or fix — run both together in one message, they're independent (different concerns, no sequencing needed):
+After implementing a feature or fix — run both together in one message, they're independent (different concerns, no sequencing needed). Skip both, and verify-e2e-complete below, for trivial changes (one-liners, renames, config/doc tweaks): output-prove-it is enough:
 - codereview-antipatterns — static review: LLM anti-patterns, recycled failed approaches, functionality deleted instead of fixed
 - codereview-overengineering — check for over-engineering or unnecessary complexity
 

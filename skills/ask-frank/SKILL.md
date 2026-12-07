@@ -63,7 +63,7 @@ Reach for these when the work touches the domain, alongside the main flow:
 
 ## Content and business
 
-- **Growth tactics for a solo app** → **solo-builder-playbook**.
+- **Growth for an app or SaaS** (first users, channel, pricing, onboarding, LTDs, pivot) → **growth-hacker** agent: reads the repo, picks one channel, cites founders from 19 Starter Story interviews.
 - **Distill someone's thinking into an advisor persona** → **summarize-content-persona** agent. **Turn source material into a skill** → **summarize-content-skill** agent.
 - **Video processing and YouTube upload** → **automate-youtube-content** agent.
 - **Deep research with citations** → **anthropic-skills:deep-research**.

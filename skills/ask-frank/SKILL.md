@@ -28,8 +28,9 @@ A **flow** is a path through the skills. Most work runs along the **main flow**;
    - Add **verify-spec-match** when there's a spec, **codereview-claudemd** after significant changes, **test-ui** for UI changes.
    - Built-ins: **`/code-review`** (correctness bugs in a diff or PR), **`/simplify`** (applies cleanups; this is where refactoring happens, never mid-TDD-loop).
 4. **Prove.** **output-prove-it** (evidence before claims) → **verify-e2e-complete** (actually runs it, hunts stubs and swallowed errors).
-5. **Ship.** frank types **`/ship`** (commit, push, PR, watch CI and reviews) or **`/steward`** (watch an existing PR). Never call these yourself.
-6. **Learn.** **compound-capture** fires on its own after real work and saves one learning to the repo. **`/audit-retro`** is on demand: after a session that went sideways, it suggests changes to the whole environment (checks, CLAUDE.md, skills, agents).
+5. **Launch gate** (first launch or major release only, not every PR) → **audit-release-readiness**: Go/No-Go report in `docs/release-readiness.md`; routes security, a11y, evals and device testing to the skills and agents that own them.
+6. **Ship.** frank types **`/ship`** (commit, push, PR, watch CI and reviews) or **`/steward`** (watch an existing PR). Never call these yourself.
+7. **Learn.** **compound-capture** fires on its own after real work and saves one learning to the repo. **`/audit-retro`** is on demand: after a session that went sideways, it suggests changes to the whole environment (checks, CLAUDE.md, skills, agents).
 
 ### Closing tiers: how much of steps 3-4 to run
 

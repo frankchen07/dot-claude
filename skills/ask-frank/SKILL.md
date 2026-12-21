@@ -53,7 +53,6 @@ A **flow** is a path through the skills. Most work runs along the **main flow**;
 Reach for these when the work touches the domain, alongside the main flow:
 
 - **Vercel**: the `vercel:*` plugin skills (deploy, env, functions, storage, AI SDK, and more). Before `vercel integration add` with an existing provider account → **setup-vercel-integration**.
-- **Railway** → **use-railway**.
 - **Shopify headless storefront** → **setup-shopify-headless**.
 - **Claude.ai custom connector / self-hosted MCP server** → **setup-claude-mcp-connector**.
 - **Photos or scans of sheets → structured data** → **setup-ocr-pipeline**.

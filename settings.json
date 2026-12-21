@@ -27,7 +27,6 @@
       "Bash(gh repo edit *visibility*)",
       "Bash(npm publish *)",
       "Bash(vercel *--prod*)",
-      "Bash(railway down*)",
       "Bash(rm -rf *)",
       "Bash(rm -fr *)",
       "Bash(rm -Rf *)",
@@ -112,8 +111,6 @@
         "*.claude.ai",
         "*.vercel.com",
         "*.vercel.app",
-        "*.railway.app",
-        "*.railway.com",
         "formulae.brew.sh"
       ]
     },

@@ -35,7 +35,7 @@ Where the procedure breaks down, common mistakes when applying it, and inputs it
 **WORKED EXAMPLE**
 One or two short walkthroughs showing the procedure applied to a concrete input and producing a concrete output. Summarize, don't quote at length.
 
-Target 300-500 lines for the main SKILL.md body. If the synthesized material would exceed that, split the deep material into `references/*.md` files (one topic per file) and keep the main file to routing logic — a short summary of what's in each reference and when to load it — following the pattern used by this project's `setup-railway` skill. Only add a `scripts/` directory if the source material implies a genuinely deterministic, repeatable helper (e.g. a checklist script, a template generator) — don't assume one is needed.
+Target 300-500 lines for the main SKILL.md body. If the synthesized material would exceed that, split the deep material into `references/*.md` files (one topic per file) and keep the main file to routing logic — a short summary of what's in each reference and when to load it — following the pattern used by this project's `setup-advisor-context` skill. Only add a `scripts/` directory if the source material implies a genuinely deterministic, repeatable helper (e.g. a checklist script, a template generator) — don't assume one is needed.
 
 **OUTPUT**
 Write a full skill directory: `skills/<name>/SKILL.md`, plus `references/*.md` and/or `scripts/*` if split out per the rule above. Do not output a single flat essence file — a skill is a directory, not a summary document. Place it under the current working directory's `skills/` folder unless told otherwise, and tell Frank exactly what you wrote and where.

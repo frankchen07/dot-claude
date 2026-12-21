@@ -43,7 +43,7 @@ Two halves. **Send** runs on the machine that has the setup. **Receive** runs on
 
 ## Receive (new machine)
 
-1. **Prerequisites**: a GitHub SSH key (`ssh -T git@github.com`), `claude`, and `jq`. Optional: `bun` (the vercel plugin's packages), `railway` (the use-railway skill and the railway MCP server) and `node` (turncard tests).
+1. **Prerequisites**: a GitHub SSH key (`ssh -T git@github.com`), `claude`, and `jq`. Optional: `bun` (the vercel plugin's packages) and `node` (turncard tests).
 2. **Get the repo**: `git clone git@github.com:frankchen07/dot-claude.git ~/.claude`. If `~/.claude` already exists because Claude Code ran first, follow the README section "Setup on another machine" (init, fetch, reset, restore). Plain `git pull` and `git clone` both fail there.
 3. **Run `~/.claude/setup.sh`**: pre-push hook, marketplaces (`--scope local`, so no absolute paths land in `settings.json`), and the turncard and vercel plugins. Safe to re-run. If the first Claude run rewrites `model` in `settings.json`, run `git -C ~/.claude restore settings.json`.
 4. **Unpack the bundle** (if one was sent):
@@ -58,7 +58,7 @@ Two halves. **Send** runs on the machine that has the setup. **Receive** runs on
    [ -f "$B/agent-memory.tgz" ] && tar -xzf "$B/agent-memory.tgz" -C ~/.claude
    ```
 
-   Each MCP server's command has to exist on this machine (e.g. `railway` for `railway mcp`, or a repo path under the new `$HOME`). Then delete the bundle on both machines.
+   Each MCP server's command has to exist on this machine (e.g. a CLI the server runs, or a repo path under the new `$HOME`). Then delete the bundle on both machines.
 5. **Verify**, with evidence and not assumption:
    - `~/.claude/skills/setup-dot-claude/portable-check.sh` → `OK`
    - `claude plugin list` → turncard and vercel enabled

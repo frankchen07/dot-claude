@@ -9,6 +9,12 @@ description: Use when moving frank's ~/.claude (the dot-claude repo) to another 
 
 Two halves. **Send** runs on the machine that has the setup. **Receive** runs on the new one. If frank only says "set up this machine", ask which side you're on only if it's not obvious from whether `~/.claude/.git` exists.
 
+## What frank runs himself
+
+`settings.json` turns on a strict sandbox and deny rules, and they apply on both machines as soon as the repo lands. Inside the sandbox the SSH key is hidden and the files git rewrites in `~/.claude` are write-protected, and Claude is denied `git push`, `git restore`, reading `~/.claude.json` and editing `settings.json`. So give frank these as `!` commands instead of running them: clone, fetch, reset, restore, pull, push, and the bundle step that reads `~/.claude.json`.
+
+The new machine needs macOS 15 or later, which has `/usr/bin/trash`, and `alias del='trash'` in `~/.zshrc`, because `rm -rf` is denied and Claude deletes with `del`. With `failIfUnavailable` on, Claude Code won't start where the sandbox can't run (Linux needs `bubblewrap` and `socat` first).
+
 ## Never moves
 
 - `plans/`: personal planning scratch. Gitignored, and it never goes in the bundle.
@@ -69,6 +75,6 @@ Two halves. **Send** runs on the machine that has the setup. **Receive** runs on
 
 ## Later: keeping machines in sync
 
-Run `git -C ~/.claude pull`. Re-run `setup.sh` when `mods/` or the plugin lines in it changed. Before pushing from either machine, run `portable-check.sh`.
+frank runs `! git -C ~/.claude pull`. Re-run `setup.sh` when `mods/` or the plugin lines in it changed. Before pushing from either machine, run `portable-check.sh`.
 
 New top-level files are ignored by default. Allowlist one in `.gitignore` only if it is portable: no absolute paths, no secrets, nothing Claude Code rewrites. Background: `docs/solutions/syncing-claude-config-between-machines.md`.

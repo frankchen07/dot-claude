@@ -48,7 +48,7 @@ The full checklist, including moving MCP servers and `agent-memory/` and the har
 ## Core files
 
 ### `CLAUDE.md`
-The global system prompt injected into every session — personality, communication style, areas of expertise, safety rules (never commit secrets, confirm before destructive/irreversible actions), and a task-lifecycle map of which skills to reach for at which point in a task.
+The global system prompt injected into every session — personality, communication style, areas of expertise, and rules with their reasons (secrets, personal data, commit/push approval, destructive actions), each pointing at the setting that enforces it where there is one. The deny rules and sandbox that enforce them live in `settings.json`.
 
 ### `settings.json`
 Runtime configuration wired at the user level.

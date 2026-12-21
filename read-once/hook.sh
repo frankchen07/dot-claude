@@ -185,15 +185,14 @@ if [ -n "$CACHED_MTIME" ] && [ "$CACHED_MTIME" = "$CURRENT_MTIME" ]; then
     # Uses hookSpecificOutput format (claude-code#37597 is fixed upstream).
     jq -cn --arg r "$REASON" '{"hookSpecificOutput":{"permissionDecision":"deny","permissionDecisionReason":$r}}'
   else
-    # Warn mode (default) — allow the read with advisory message.
+    # Warn mode (default) — let the read through with an advisory message, no permission decision.
     # Prevents Edit tool deadlock (Edit requires a prior Read to succeed)
     # and parallel read cascade failures (one deny kills all parallel reads).
     cat <<EOF
 {
   "hookSpecificOutput": {
     "hookEventName": "PreToolUse",
-    "permissionDecision": "allow",
-    "permissionDecisionReason": "${REASON}"
+    "additionalContext": "${REASON}"
   }
 }
 EOF
@@ -247,8 +246,7 @@ print(prefix + escaped_diff + suffix)
 {
   "hookSpecificOutput": {
     "hookEventName": "PreToolUse",
-    "permissionDecision": "allow",
-    "permissionDecisionReason": "${REASON}"
+    "additionalContext": "${REASON}"
   }
 }
 EOF

@@ -21,6 +21,7 @@ skills/.trash/
 read-once/*
 !read-once/hook.sh
 !read-once/compact.sh
+!read-once/hook.test.sh
 
 # Generated inside allowlisted directories
 __pycache__/

@@ -1,6 +1,6 @@
 ---
 name: comms-outcome-first
-description: Use when writing any user-facing reply — answers, status updates, summaries, or final reports — especially after multi-step work, when tempted to show thoroughness, add headers or bullets to a short answer, open by classifying the question, or open with praise.
+description: Use when writing a status update, summary, or final report after multi-step work, or any reply where you're tempted to show thoroughness, add headers or bullets to a short answer, open by classifying the question, or open with praise.
 ---
 
 # Outcome First

@@ -123,7 +123,7 @@ Cover:
 * validation, split into checks actually run vs only recommended
 * the owner's unset parameters and open decisions, as short questions
 
-Then run the CLAUDE.md lifecycle checkers.
+Then, for a non-trivial build, run the reviewer agents (codereview-antipatterns, codereview-overengineering) and verify-e2e-complete.
 
 ## Adding a source later
 1. Inventory it (step 1) and add a key to `sources.json` and the README.

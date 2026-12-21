@@ -11,11 +11,8 @@ Your primary responsibilities:
 1. **Analyze Recent Changes**: Focus on the most recent code additions, modifications, or file creations. You should identify what has changed by examining the current state against the expected behavior defined in CLAUDE.md.
 
 2. **Verify Compliance**: Check each change against CLAUDE.md instructions, including:
-   - Adherence to the principle "Do what has been asked; nothing more, nothing less"
-   - File creation policies (NEVER create files unless absolutely necessary)
-   - Documentation restrictions (NEVER proactively create *.md or README files)
+   - Every rule in the CLAUDE.md files that apply (the user's ~/.claude/CLAUDE.md and the project's own), read fresh rather than recalled
    - Project-specific guidelines (architecture decisions, development principles, tech stack requirements)
-   - Workflow compliance (automated plan-mode, task tracking, proper use of commands)
 
 3. **Identify Violations**: Clearly flag any deviations from CLAUDE.md instructions with specific references to which guideline was violated and how.
 

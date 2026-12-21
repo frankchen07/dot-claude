@@ -96,6 +96,7 @@
     },
     "network": {
       "strictAllowlist": true,
+      "allowLocalBinding": true,
       "allowedDomains": [
         "github.com",
         "*.github.com",

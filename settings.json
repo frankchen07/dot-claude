@@ -4,7 +4,40 @@
     "CLAUDE_CODE_SUBAGENT_MODEL": "haiku"
   },
   "permissions": {
-    "defaultMode": "bypassPermissions"
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.claude.json)",
+      "Read(~/.npmrc)",
+      "Read(~/.netrc)",
+      "Edit(~/.claude/settings.json)",
+      "Edit(~/.claude/settings.local.json)",
+      "Bash(git * --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git stash drop *)",
+      "Bash(git clean *)",
+      "Bash(git restore *)",
+      "Bash(git push *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh api *merge*)",
+      "Bash(gh repo delete *)",
+      "Bash(gh repo edit *visibility*)",
+      "Bash(npm publish *)",
+      "Bash(vercel *--prod*)",
+      "Bash(railway down*)",
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+      "Bash(rm -Rf *)",
+      "Bash(rm -r -f *)",
+      "Bash(rm -f -r *)",
+      "Bash(gh api *DELETE*)"
+    ],
+    "ask": [
+      "Bash(git commit *)"
+    ]
   },
   "model": "opus",
   "fallbackModel": [
@@ -47,5 +80,51 @@
   },
   "showThinkingSummaries": true,
   "skipDangerousModePermissionPrompt": true,
-  "verbose": true
+  "verbose": true,
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": false,
+    "credentials": {
+      "envVars": [
+        {
+          "name": "CLAUDE_CODE_MESSAGING_TOKEN",
+          "mode": "deny"
+        }
+      ]
+    },
+    "network": {
+      "strictAllowlist": true,
+      "allowedDomains": [
+        "github.com",
+        "*.github.com",
+        "*.githubusercontent.com",
+        "ghcr.io",
+        "registry.npmjs.org",
+        "*.npmjs.org",
+        "registry.yarnpkg.com",
+        "bun.sh",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "*.anthropic.com",
+        "*.claude.ai",
+        "*.vercel.com",
+        "*.vercel.app",
+        "*.railway.app",
+        "*.railway.com",
+        "formulae.brew.sh"
+      ]
+    },
+    "excludedCommands": [
+      "gh *",
+      "trash *",
+      "del *"
+    ],
+    "filesystem": {
+      "allowWrite": [
+        "/private/var/folders"
+      ]
+    }
+  }
 }

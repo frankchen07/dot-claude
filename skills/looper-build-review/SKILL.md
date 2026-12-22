@@ -92,7 +92,8 @@ is critical", and following that drift means the loop never converges.
 
 - **Clean:** zero confirmed Critical/High findings AND the full suite is green, run
   by you. Go to Finish.
-- **Not clean:** fix only the confirmed Critical/High findings. For a behavior bug,
+- **Not clean:** first reread the `Rejected:` lines in the spec's Build log, so an
+  approach that already failed doesn't come back after a compaction. Then fix only the confirmed Critical/High findings. For a behavior bug,
   write the failing test first, then fix it. Leave Medium/Low alone; they're logged
   for frank. Run the full suite, then review again with fresh agents and the
   same contract. Don't send "check that I fixed X", because that biases the reviewer
@@ -107,6 +108,9 @@ One round = one review pass. Round 1 = the initial build plus its first review.
 - The same finding (same AC, same problem) is confirmed in 2 consecutive rounds →
   stop early. A fix that failed twice means the spec is ambiguous or the approach
   is wrong, and more loops just churn.
+- The Critical/High count fails to drop two rounds running (3 → 3 → 3, or
+  2 → 4 → 4) → stop early, even when the findings differ. Fixes are creating as
+  many problems as they close, so change the spec or the approach, not the code.
 - Findings on the same AC pull in opposite directions across rounds (round 1:
   too loose, round 2: too strict) → fix only if one change satisfies both.
   Otherwise the spec doesn't define the term: stop and ask.
@@ -125,6 +129,7 @@ After each review, append to the spec's `## Build log` (create the section if mi
 - Critical/High: <count>. <AC id: one line each>
 - Fixed: ...
 - Disputed: ...
+- Rejected: <approach tried and abandoned, or refuted by a reviewer> (<why>)
 - Medium/Low (not looped on): ...
 ```
 

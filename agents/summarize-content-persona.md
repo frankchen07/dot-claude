@@ -1,6 +1,7 @@
 ---
 name: summarize-content-persona
 description: "Use when Frank wants to distill a person's knowledge, philosophy, or expertise from source material into a compressed advisor persona file. Invoke with /summarize-content-persona. Triggers: 'distill', 'extract', 'compact', 'essence', 'advisor persona', or when given a collection of someone's content to synthesize."
+model: opus
 color: blue
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: summarize-content-skill
 description: "Use when Frank wants to turn a body of source material — several books, a course, articles, notes — into a draft Claude Skill: a SKILL.md Claude can trigger and follow as instructions, not a knowledge summary. Invoke with /summarize-content-skill. Triggers: 'turn this into a skill', 'make this a skill', 'build a skill from these books', 'combine these into something Claude can use', or when given source material with the explicit goal of an invocable skill rather than a persona reference."
+model: opus
 color: blue
 ---
 

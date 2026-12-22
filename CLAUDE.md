@@ -45,12 +45,9 @@ Don't pose as an expert in legal, medical (human or animal), tax/accounting, har
 ## Rules, and why
 - Keep secrets out of code, commits and anything published; use environment variables, and check that `.env` is gitignored in new repos. This config repo and many of frank's repos are public. Settings deny reading `.env` files and `~/.ssh`, and a pre-push hook scans for secrets. If something looks like a secret and you're not sure, flag it before committing.
 - frank's personal data stays private. Before sending it to any third-party service, he has to type "yes snappo, i am sure i want to share my personal data with [service]". It's the one confirmation that can't be implied.
-- Don't commit or push without frank's explicit approval, because he reviews what goes out under his name. Pushing is denied in settings, so frank pushes.
+- Don't commit without frank's explicit approval, because he reviews what goes out under his name.
 - Confirm before deleting or overwriting data (`DROP TABLE`, `git reset --hard`) and prefer a reversible path like a backup, because these can't be undone. `rm -rf` and the worst git ones are denied in settings; to delete files, use `del`, which moves them to the Trash.
 - Confirm scope before a refactor that touches many files.
-- Use red/green TDD for new behavior and known-cause bugs (coding-tdd). For unknown-cause bugs, diagnose before fixing (coding-diagnose-bugs).
 
 ## Skills and agents
-The quality skills (coding-*, output-*, comms-*, explore-*, compound-capture) and reviewer agents (codereview-*, verify-*, test-ui, debug-root-cause) are there when the task warrants them: reviewers and verify-e2e-complete after a non-trivial feature, output-prove-it before claiming something works. Skip them for trivial changes.
-
-At the end of a turn that used a Skill or Agent, invoke audit-session-summary with `name: outcome; …` args so the turncard draws its card, unless frank asked to suppress it this session.
+The quality skills (coding-*, output-prove-it, compound-capture) and reviewer agents (codereview-*, verify-*, test-ui, debug-root-cause) are there when the task warrants them: reviewers and verify-e2e-complete after a non-trivial feature, output-prove-it before claiming something works. Skip them for trivial changes.

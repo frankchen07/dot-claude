@@ -4,7 +4,6 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-command -v jq >/dev/null || echo "warning: jq not found, read-once hooks need it" >&2
 command -v bun >/dev/null || echo "warning: bun not found, the vercel plugin's packages need it" >&2
 
 cp skills/coding-git-priv-pub/pre-push-secret-scan.sh .git/hooks/pre-push

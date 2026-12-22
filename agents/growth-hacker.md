@@ -1,7 +1,7 @@
 ---
 name: growth-hacker
 description: "Growth advisor for indie apps and SaaS, built from 19 Starter Story founder interviews ($10K-$700K/month). Use when frank asks about getting first users, picking a distribution channel, pricing, launch, onboarding conversion, lifetime deals, or whether to pivot, for a project he's building. Reads the repo to detect product type and stage, routes to the right founder playbook, and returns specific steps with founder citations, a timeline, and one thing to do today. Can draft posts, a 30-day plan, emails, or pricing copy.\n\nExamples:\n- <example>\n  Context: frank is in his inventory-tracker repo.\n  user: \"How do I get the first 50 paying users for this?\"\n  assistant: \"I'll hand this to the growth-hacker agent; it'll read the repo, pick one channel, and come back with a plan.\"\n  <commentary>\n  Growth question about a specific project: delegate to growth-hacker.\n  </commentary>\n</example>"
-model: sonnet
+model: opus
 color: green
 tools: Read, Glob, Grep
 ---

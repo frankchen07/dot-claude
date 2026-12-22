@@ -1,8 +1,4 @@
 {
-  "env": {
-    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "50",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku"
-  },
   "permissions": {
     "defaultMode": "bypassPermissions",
     "deny": [
@@ -42,30 +38,6 @@
   "fallbackModel": [
     "sonnet"
   ],
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Read",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/read-once/hook.sh"
-          }
-        ]
-      }
-    ],
-    "PostCompact": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/read-once/compact.sh"
-          }
-        ]
-      }
-    ]
-  },
   "enabledPlugins": {
     "vercel@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": false,
